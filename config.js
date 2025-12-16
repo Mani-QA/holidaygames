@@ -16,10 +16,10 @@ const CONFIG = {
     // Scores for each team on each day
     // Format: { 'team-id': [day1Score, day2Score, day3Score, day4Score] }
     scores: {
-        'red-giant': [6, 0, 0, 0],
-        'blue-moon': [2, 0, 0, 0],
-        'aasai-chocolate': [7, 0, 0, 0],
-        'manjal-veeran': [5, 0, 0, 0]
+        'red-giant': [6, 8, 0, 0],
+        'blue-moon': [2, 3, 0, 0],
+        'aasai-chocolate': [7, 4, 0, 0],
+        'manjal-veeran': [5, 8, 0, 0]
     }
 };
 
