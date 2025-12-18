@@ -16,10 +16,10 @@ const CONFIG = {
     // Scores for each team on each day
     // Format: { 'team-id': [day1Score, day2Score, day3Score, day4Score] }
     scores: {
-        'red-giant': [6, 8, 10, 0],
-        'blue-moon': [2, 3, 9, 0],
-        'aasai-chocolate': [7, 4, 5, 0],
-        'manjal-veeran': [5, 8, 13, 0]
+        'red-giant': [6, 8, 10, 12],
+        'blue-moon': [2, 3, 9, 11],
+        'aasai-chocolate': [7, 4, 5, 15],
+        'manjal-veeran': [5, 8, 13, 19]
     }
 };
 
@@ -62,5 +62,6 @@ function getOverallWinners() {
     
     return totalScores.filter(t => t.score === maxScore);
 }
+
 
 
